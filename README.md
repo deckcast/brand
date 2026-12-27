@@ -5,7 +5,7 @@
 
 # DeckCast brand
 
-This repository has the DeckCast logo and the marks of the DeckCast programs, to use in documents, websites and posts about DeckCast.
+This repository has the DeckCast logo and the marks of the DeckCast programs.
 
 **Dub. Tag. Mix. Sing. Cast. Roll. Keep.**
 
@@ -22,3 +22,7 @@ Every program has the same record. The color of the record and the three shapes 
 | <img alt="" src="icons/keep.svg" width="64"> | Keep | Media archives |
 
 To use the files, the colors and the type correctly, read [docs/usage.md](docs/usage.md).
+
+## License
+
+All rights reserved. You can show the unmodified logos to refer to DeckCast, for example in an article or a link. For all other uses, ask for permission first. The brand is not open source, but the DeckCast programs are. Read the [LICENSE](LICENSE).

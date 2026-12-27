@@ -1,5 +1,7 @@
 # How to use the DeckCast brand
 
+The [LICENSE](../LICENSE) tells which uses are permitted. This page tells how to show the brand correctly.
+
 ## Files
 
 | Folder | Contents | Use |
