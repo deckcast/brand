@@ -1,0 +1,49 @@
+DeckCast Brand License
+
+Copyright (C) 2026 The DeckCast authors. All rights reserved.
+
+This license applies to all files in this repository. "The brand" is the
+DeckCast name, the names of the DeckCast programs when they are used with it,
+the logos, the marks, the icons and the tagline.
+
+1. What you can do without permission
+
+   You can show an unmodified logo, mark or icon from this repository to refer
+   to DeckCast or to one of its programs, for example in an article, in a
+   review, or in a link to the DeckCast website. Follow docs/usage.md.
+
+2. What you must not do without written permission
+
+   a. Change the logos, marks or icons, or make other works from them.
+   b. Use the brand, or a brand that is easily confused with it, for a different
+      product, service, company or project. This includes changed versions of
+      the DeckCast programs that you give to other people.
+   c. Use the brand in a way that tells or suggests that the DeckCast authors
+      made, approved or support something, when they did not.
+   d. Sell the logos, marks or icons, or goods that show them.
+   e. Distribute the files of this repository as a collection.
+
+3. Source code of the programs
+
+   The source code of DeckCast has its own license, the GNU General Public
+   License. This license does not change the rights that the GNU General Public
+   License gives you, also for the copies of the marks in that source code. The
+   GNU General Public License does not give you a right to use the brand as a
+   trademark.
+
+4. Other rights
+
+   All rights that this license does not give are reserved. This license does
+   not limit the uses that the law permits without permission. The typeface
+   Archivo is not part of the brand. It has the SIL Open Font License.
+
+5. No warranty
+
+   The files are supplied "as is", without warranty of any kind. The DeckCast
+   authors are not liable for damage that comes from the use of the files.
+
+6. End of this license
+
+   The permission in section 1 ends if you do not obey this license.
+
+To ask for permission, open an issue at https://github.com/deckcast/brand/issues
